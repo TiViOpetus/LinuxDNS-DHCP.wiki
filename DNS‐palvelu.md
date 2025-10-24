@@ -9,3 +9,9 @@ Verkon nimipalvelua ylläpidetään tietokoneella, jossa sijaitsee ensisijainen 
 Vyöhykkeen luomisen jälkeen voidaan lisätä IPv4-osoitetietueita (A record) valitsemalla vyöhyke ja painamalla `Add Record to Selected`.
 
 ![Tietueen lisääminen](https://github.com/TiViOpetus/LinuxDNS-DHCP/blob/main/A-record.png)
+
+Osoitetietueesta annettavat tiedot:
+
+<img src="https://github.com/user-attachments/assets/c451177a-0a33-4791-87f9-704fa34a66bf" />
+
+Jos tarvitaan käänteishakutiedot, syötetaan samat arvot ja valitaan tietuetyypiksi `Reverse Address`.
