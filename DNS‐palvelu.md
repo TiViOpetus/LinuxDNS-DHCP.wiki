@@ -15,3 +15,5 @@ Osoitetietueesta annettavat tiedot:
 <img src="https://github.com/user-attachments/assets/c451177a-0a33-4791-87f9-704fa34a66bf" />
 
 Jos tarvitaan käänteishakutiedot, syötetaan samat arvot ja valitaan tietuetyypiksi `Reverse Address`.
+
+> :warning: Kun tiedot on syötetty, palvelimen tietokanta pitää päivittää päivityspainikkeella.
