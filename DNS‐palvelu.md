@@ -16,4 +16,4 @@ Osoitetietueesta annettavat tiedot:
 
 Jos tarvitaan käänteishakutiedot, syötetaan samat arvot ja valitaan tietuetyypiksi `Reverse Address`.
 
-> :warning: Kun tiedot on syötetty, palvelimen tietokanta pitää päivittää päivityspainikkeella.
+> :warning: Kun tiedot on syötetty, palvelimen tietokanta pitää päivittää päivityspainikkeella ikkunan oikeasta yläkulmasta.
