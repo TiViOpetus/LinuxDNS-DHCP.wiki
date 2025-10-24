@@ -17,3 +17,7 @@ Osoitetietueesta annettavat tiedot:
 Jos tarvitaan käänteishakutiedot, syötetaan samat arvot ja valitaan tietuetyypiksi `Reverse Address`.
 
 > :warning: Kun tiedot on syötetty, palvelimen tietokanta pitää päivittää päivityspainikkeella ikkunan oikeasta yläkulmasta.
+
+Palvelimen toiminnan voi tarkistaa oikean koneen (VMWare Host) kautta Windows:n `nslookup`-komennolla
+
+<img width="568" height="316" alt="image" src="https://github.com/user-attachments/assets/2690c979-659e-4803-ac9b-50419d2822d8" />
