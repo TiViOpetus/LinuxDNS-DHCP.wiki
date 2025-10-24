@@ -3,8 +3,8 @@ VMWare-virtuaalikoneeseen on asennettu **Debian 13.1**. Virtuaalikone on tehtu o
 
 | Asetus | Arvo |
 |---|---|
-konenimi | `virtualcampus`
-verkkoalue | `starasoft.intra`
+konenimi | `debian-dns-dhcp`
+verkkoalue | `net2.intra`
 root-käyttäjän salasana | `Q2werty7`
 ensimmäinen käyttäjä | Mika Vainio
 ensimmäisen käyttäjän tunnus | `mikav`
