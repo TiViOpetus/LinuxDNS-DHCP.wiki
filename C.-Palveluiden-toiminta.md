@@ -9,5 +9,5 @@ Työasema kysyy osoitetta aina ensin omalta DNS-palvelimelta. Nykyisin oma DNS-p
 
 Täydelliseen DNS-nimeen kuuluu koko polku koneen nimestä juureen. Tämä ns. FQDN-nimi (Fully Qualified Domain Name) on esimerkin tapauksessa `www.emea.ibm.com.`. 
 
-> :warning: Microsoftin käyttöliittymissä FQDN saattaa vaatia viimeisen pisteen pois jättämisen. Samassa työkalussa voi olla tilanne, jossa joihinkin kenttiin, joiden nimessä on FQDN-lyhenne nimi tulee juuren tunniste mukaan lukien ja joissakin se pitää jättää pois. Tilanne selviää kuitenkin lukemalla virheilmoitukset huolella.
+> :warning: Microsoftin käyttöliittymissä FQDN saattaa vaatia viimeisen pisteen pois jättämisen. Samassa työkalussa voi olla tilanne, jossa joihinkin kenttiin, joiden nimessä on FQDN-lyhenne, nimi tulee juuren tunnistella ja joissakin se pitää jättää pois. Tilanne selviää kuitenkin lukemalla virheilmoitukset huolella.
 
