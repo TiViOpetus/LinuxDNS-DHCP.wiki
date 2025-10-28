@@ -1,0 +1,6 @@
+# DNS-palvelun toimintaperiaate
+DNS (Domain Name Services) on globaali hajautettu tietokanta, jonka avulla verkkojen ja tietokoneiden nimet voidaan vaihtaa niiden IP-osoitteisiin nimikyselyjä tekemeällä. Järjestemän periaatekaavio on kuvattu alle:
+
+<img width="1081" height="649" alt="DNSHajautettuTietokanta" src="https://github.com/user-attachments/assets/1bbda0d7-eb91-4e7e-b11c-39eafb49b696" />
+
+Koko palvelua ylläpitää 13 kpl identtisiä DNS-palvelimia, joiden ainoa tehtävä on ohjata nimikyselyitä tekevät tietokoneet kysymään tietoja seuraavan tason palvelimilta. Nämä palvelimet vastaavat verkkotunnustyypeistä, kuten com, biz, net, edu, org tai kansallisista verkoista kuten fi, se, tai uk. Nämä puolestaan taas välittävät kyselyt edelleen organisaatiotason nimipalvelimille. Erittäin suurissa organisaatioissa voi vielä olla organisaatioyksikkökohtaisia nimipalvelimia, kuten kuvan esimerkissä IBM:n organisaatiolla on EMEA (Europe Middle East Africa) organisaatioyksikkö, jolla on omat nimipalvelimet. Pienemmillä organisaatioilla ei välttämättä ole lainkaan omia nimipalvelimia, vaan ne ostavat palvelun omalta internet-operaattoriltaan.
