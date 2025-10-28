@@ -11,3 +11,7 @@ Täydelliseen DNS-nimeen kuuluu koko polku koneen nimestä juureen. Tämä ns. F
 
 > :warning: Microsoftin käyttöliittymissä FQDN saattaa vaatia viimeisen pisteen pois jättämisen. Samassa työkalussa voi olla tilanne, jossa joihinkin kenttiin, joiden nimessä on FQDN-lyhenne, nimi tulee juuren tunnistella ja joissakin se pitää jättää pois. Tilanne selviää kuitenkin lukemalla virheilmoitukset huolella.
 
+## DHCP-palvelun toimintaperiaate
+Jos verkon laitteille ei määritellä kiinteitä IP-asetuksia, ne voidaan hakea joko DHCP-palvelimelta (Dynamic Host Configuration Protocol) tai BOOTP-palvelimelta (Bootsrap Protocol). Työasemat ja palvelimet käyttävät nykyisin lähes poikkeuksetta DHCP-palvelimia. Niissä on usein myös BOOTP-tuki.
+
+<img alt="DHCPPeriaate" src="https://github.com/user-attachments/assets/3b639b54-f328-491b-a221-66cf0f99ade9" />
