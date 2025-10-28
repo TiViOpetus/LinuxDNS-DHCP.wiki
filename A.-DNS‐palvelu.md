@@ -24,3 +24,34 @@ Jos tarvitaan käänteishakutiedot on luotava käänteihakuvyöhyke (reverse loo
 Palvelimen toiminnan voi tarkistaa oikean koneen (VMWare Host) kautta Windows:n `nslookup`-komennolla
 
 <img alt="image" src="https://github.com/user-attachments/assets/2690c979-659e-4803-ac9b-50419d2822d8" />
+
+Vyöhyketidot voi tarkistaa seuraavasti
+```shell
+mikav@debian-dns-dhcp:/var/lib/bind$ cat net2.intra.hosts 
+$ttl 1H
+net2.intra.	IN	SOA	debian-dns-dhcp. support.net2.intra. (
+			2025102802
+			1H
+			10M
+			5D
+			1H )
+net2.intra.	IN	NS	debian-dns-dhcp.
+virtualcampus	IN	A	192.168.231.102
+ope	IN	A	192.168.231.1
+
+```
+Vastaavasti käänteishakuvyöhyke näyttää seuraavalta:
+
+```shell
+mikav@debian-dns-dhcp:/var/lib/bind$ cat 192.168.231.rev 
+$ttl 3600
+231.168.192.in-addr.arpa.	IN	SOA	debian-dns-dhcp. hostmaster.net2.intra. (
+			2025102801
+			3600
+			600
+			1209600
+			3600 )
+231.168.192.in-addr.arpa.	IN	NS	debian-dns-dhcp.
+1.231.168.192.in-addr.arpa.	IN	PTR	opettaja.net2.intra.
+
+```
