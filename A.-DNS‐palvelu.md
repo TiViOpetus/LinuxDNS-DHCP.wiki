@@ -18,6 +18,9 @@ Jos tarvitaan käänteishakutiedot on luotava käänteihakuvyöhyke (reverse loo
 
 <img alt="image" src="https://github.com/user-attachments/assets/873fdfd4-ee40-45e4-9262-39e2a9525ef3" />
 
+Vyöhykkeen luomisen jälkeen siihen voidaan alkaa syöttää tietoja. Käytännössä käänteihakuja tarvitaan postipalvelimien  yhteydessä. Postia vastaanottava palvelin haluaa selvittää IP-osoitteen perusteella, minkä niminen palvelin sähköpostia lähettää. Tarkoitus on vaikeuttaa roskapostittamista.
+
+<img alt="image" src="https://github.com/user-attachments/assets/1ce6bcc2-0f70-4eab-a8b9-2b7d0a687a6e" />
 
 > :warning: Kun tiedot on syötetty, palvelimen tietokanta pitää päivittää päivityspainikkeella ikkunan oikeasta yläkulmasta.
 
