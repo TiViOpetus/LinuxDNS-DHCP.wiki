@@ -58,3 +58,8 @@ $ttl 3600
 1.231.168.192.in-addr.arpa.	IN	PTR	opettaja.net2.intra.
 
 ```
+## Muita verkkoja koskevien kyselyiden välittäminen
+
+DNS-palvelin vastaa vain siitä verkosta, jonka Master-palvelimena se toimii. Muita verkkoja koskevat kyselyt ohjataan eteenpäin. Tämä tehdään määrittelemälle **Forwarder**-palvelimia. Rasekon labraverkoista kyselyt ohjataan edelleen Rasekon sisäisille DNS-palvelimille, jotka löytyvät osoitteista `10.66.0.2` ja `10.66.0.3`. Lisäksi voidaan käyttää oman operaattorin tai esim. Googlen nimipalvelimia, kuten osoitteesta `8.8.8.8` löytyvää DNS-palvelinta. Asetukset tehdään `Forwarding And Transfers`-painikkeella. Se avaa seuraavan ikkunan:
+
+<img alt="image" src="https://github.com/user-attachments/assets/62e74d12-19fd-4dd7-827c-e24b48675dbc" />
