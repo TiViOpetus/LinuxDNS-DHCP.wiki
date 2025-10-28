@@ -62,5 +62,5 @@ $ttl 3600
 
 DNS-palvelin vastaa vain siitä verkosta, jonka Master-palvelimena se toimii. Muita verkkoja koskevat kyselyt ohjataan eteenpäin. Tämä tehdään määrittelemälle **Forwarder**-palvelimia. Rasekon labraverkoista kyselyt ohjataan edelleen Rasekon sisäisille DNS-palvelimille, jotka löytyvät osoitteista `10.66.0.2` ja `10.66.0.3`. Lisäksi voidaan käyttää oman operaattorin tai esim. Googlen nimipalvelimia, kuten osoitteesta `8.8.8.8` löytyvää DNS-palvelinta. Asetukset tehdään `Forwarding And Transfers`-painikkeella. Se avaa seuraavan ikkunan:
 
-<img alt="image" src="https://github.com/user-attachments/assets/4bf3234e-f5a4-433d-971f-884410351065" />
+<img alt="image" src="https://github.com/user-attachments/assets/73710350-babf-46f3-b135-d6379cc2adde" />
 
