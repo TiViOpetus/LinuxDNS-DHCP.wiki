@@ -14,10 +14,13 @@ Osoitetietueesta annettavat tiedot:
 
 <img src="https://github.com/user-attachments/assets/c451177a-0a33-4791-87f9-704fa34a66bf" />
 
-Jos tarvitaan käänteishakutiedot on luotava käänteihakuvyöhyke.
+Jos tarvitaan käänteishakutiedot on luotava käänteihakuvyöhyke (reverse lookup zone).
+
+<img alt="image" src="https://github.com/user-attachments/assets/873fdfd4-ee40-45e4-9262-39e2a9525ef3" />
+
 
 > :warning: Kun tiedot on syötetty, palvelimen tietokanta pitää päivittää päivityspainikkeella ikkunan oikeasta yläkulmasta.
 
 Palvelimen toiminnan voi tarkistaa oikean koneen (VMWare Host) kautta Windows:n `nslookup`-komennolla
 
-<img width="568" height="316" alt="image" src="https://github.com/user-attachments/assets/2690c979-659e-4803-ac9b-50419d2822d8" />
+<img alt="image" src="https://github.com/user-attachments/assets/2690c979-659e-4803-ac9b-50419d2822d8" />
