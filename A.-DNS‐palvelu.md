@@ -73,4 +73,9 @@ _Ensimmäisen palvelimen DNS-tietueet_
 
 
 
-## Tietueen lisääminen käsin
+## Tietueen lisääminen käsin.
+Osoitetietueet voi lisätä käsin valitsemalla vyöhykekansion ja valitsemalla hiiren 2-painikkeen valikosta `New Host (A or AAAA)`. Jos halutaan luoda käänteishakutietueita, on ensin luotava niitä varten käänteishakuvyöhyke.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4937461b-7b8e-49ba-ac9d-a86eeae11966" />
+
+_Service-tietue, jonka avulla on määritelty Windows-lisenssien aktivointipalvelin koulun laboratorioverkosta._
