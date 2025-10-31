@@ -64,3 +64,5 @@ DNS-palvelin vastaa vain siitä verkosta, jonka Master-palvelimena se toimii. Mu
 
 <img alt="image" src="https://github.com/user-attachments/assets/73710350-babf-46f3-b135-d6379cc2adde" />
 
+# Windows Server DNS
+Kun luodaan Windows-pohjainen verkko, ensimmäisenä rakennetaan hakemistopalvelu **Active Directory (AD)**. Hakemistopalvelin-roolin yhteydessä asennetaan myös DNS-palvelin. Ensimmäinen AD-palvelin toimii ns. **Global Catalog Server (GC)**-hakemistona ja sen asennuksen yhteydessä luodaan ns. hakemistopuiden metsä (forest). Seuraavat AD-palvelimet lisätään tähän metsään.
